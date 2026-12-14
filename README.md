@@ -8,11 +8,14 @@
 
 ```bash
 python -m venv --system-site-packages .venv
+.venv/bin/python -m pip install --no-deps -r requirements-server.txt
 .venv/bin/python -c 'import torch, numpy, pandas, scipy, sklearn, yaml, tqdm; print(torch.__version__, torch.cuda.is_available())'
 bash scripts/smoke-sasrec.sh 0
 ```
 
 最后一行使用 GPU 0 在 Amazon Grocery 上训练一轮并评测。`bash scripts/smoke-sasrec.sh ""` 可强制用 CPU。日志和权重写进各自的 `runs/sasrec-smoke.*` 目录。验证运行用于检查环境，正式实验需确定训练轮次和评测设置。
+
+课程服务器的 Python 为 3.12.2，PyTorch 为 2.4.1+cu121。服务器上的项目环境已准备使用 `/home/zbq/dcrec-rechorus/.venv`。服务器访问 PyPI 超时时，把对应 NumPy wheel 上传后，用 `.venv/bin/python -m pip install --no-index --no-deps /path/to/numpy.whl` 离线安装，命令中的路径替换为完整 wheel 路径。
 
 ## 目录怎么看
 
@@ -24,6 +27,7 @@ bash scripts/smoke-sasrec.sh 0
 | `src/helpers/BaseRunner.py` | 训练、验证、早停和计算 HR、NDCG |
 | `data/` | Amazon Grocery 有现成划分。MovieLens 1M 提供了预处理 Notebook，正式实验前需生成数据 |
 | `scripts/smoke-sasrec.sh` | SASRec 的单轮环境验证命令 |
+| `requirements-server.txt` | 服务器项目环境额外固定的依赖 |
 | `runs/` | 脚本生成的实验日志和模型权重 |
 
 ## 两人怎么接手
