@@ -1,0 +1,24 @@
+{
+  "Grocery_and_Gourmet_Food": {
+    "head_threshold": 13,
+    "middle_threshold": 7,
+    "tie_policy": "same_frequency_same_group",
+    "train_items": 8687,
+    "data_sha256": {
+      "train.csv": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+      "dev.csv": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+      "test.csv": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+    }
+  },
+  "ML_1MTOPK": {
+    "head_threshold": 272,
+    "middle_threshold": 67,
+    "tie_policy": "same_frequency_same_group",
+    "train_items": 3125,
+    "data_sha256": {
+      "train.csv": "afee2a05850a885d190232451abd704db607051a2622fa3bc35340e6ba7ad9a2",
+      "dev.csv": "5ddb57836fc82bb7653b8d20938662f2e9505123fc6464cd21a7e0bd93739807",
+      "test.csv": "bf889437a2a4a6061bf998577c7c6191993339caee1f0c289e918670bead3094"
+    }
+  }
+}

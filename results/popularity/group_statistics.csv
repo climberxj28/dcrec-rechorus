@@ -1,0 +1,9 @@
+dataset,group,items,train_interactions,dev_samples,test_samples,test_share
+Grocery_and_Gourmet_Food,head,1893,80707,8324,7469,0.508752809754104
+Grocery_and_Gourmet_Food,middle,2490,22011,2658,2664,0.18145902867652067
+Grocery_and_Gourmet_Food,tail,4304,19174,3645,4378,0.2982085688985764
+Grocery_and_Gourmet_Food,cold_start,26,0,54,170,0.011579592670798992
+ML_1MTOPK,head,625,393827,1660,1805,0.6273896419881821
+ML_1MTOPK,middle,937,135581,685,810,0.28154327424400416
+ML_1MTOPK,tail,1563,39323,244,262,0.0910670837678137
+ML_1MTOPK,cold_start,0,0,0,0,0.0
