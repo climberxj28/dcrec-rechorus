@@ -61,3 +61,36 @@ Evaluation uses the original sampled candidate sets rather
 than full-catalog ranking.
 
 DCRec evaluation is pending.
+
+## Final three-model evaluation
+
+All 18 popularity evaluations have been completed:
+- SASRec: 2 datasets x 3 seeds
+- GRU4Rec: 2 datasets x 3 seeds
+- DCRec: 2 datasets x 3 seeds
+
+DCRec evaluation uses the frozen source snapshots,
+training data copies, and checkpoints from the formal runs.
+
+The same popularity thresholds, test samples, candidate
+construction, and ranking metrics are used for all models.
+
+Verification includes:
+- Dataset hash consistency
+- Common evaluation code consistency
+- Test sample and group alignment
+- Formal test metric consistency
+- Weighted group metric consistency
+- Group sample count verification
+
+Final result files:
+- all_models_group_detail.csv: 63 records
+- all_models_group_summary.csv: 21 records
+
+Main findings:
+- DCRec improves overall recommendation performance.
+- Improvements are particularly pronounced for middle
+  and tail popularity groups.
+- DCRec does not improve cold-start performance.
+- Popularity-group results alone do not establish
+  causal effects of the conformity debiasing mechanism.
